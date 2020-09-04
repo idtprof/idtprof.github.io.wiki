@@ -1,5 +1,6 @@
-| Abbreviation | File format | MIME type | File extension(s) | Browser compatibility
-APNG	Animated Portable Network Graphics	image/apng	.apng	Chrome, Edge, Firefox, Opera, Safari
+| Abbreviation | File format | MIME type | File extension(s) | Browser compatibility |
+| :----------- | :---------: | :-------: | :---------------: | :-------------------: |
+| APNG | Animated | Portable Network Graphics | image/apng | .apng | Chrome, Edge, Firefox, Opera, Safari |
 BMP	Bitmap file	image/bmp	.bmp	Chrome, Edge, Firefox, Internet Explorer, Opera, Safari
 GIF	Graphics Interchange Format	image/gif	.gif	Chrome, Edge, Firefox, Internet Explorer, Opera, Safari
 ICO	Microsoft Icon	image/x-icon	.ico, .cur	Chrome, Edge, Firefox, Internet Explorer, Opera, Safari
