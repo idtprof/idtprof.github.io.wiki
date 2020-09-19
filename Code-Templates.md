@@ -25,7 +25,6 @@
 ## Basic HTML5 Template
 
 ```
-
 <!DOCTYPE html>
 <!--
      Name: your-name-here
