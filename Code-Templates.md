@@ -13,6 +13,7 @@
 <html lang="en-us">
   <head>
     <meta charset="utf-8">
+    <link rel="stylesheet" href="style.css">
     <title><!--Title of your page--></title>
   </head>
   <body>
@@ -29,7 +30,7 @@
 <!--
      Name: your-name-here
      Date: the-date-here
-     Section: CSE 154 your-section-here
+     Section: ITSE-1411
 
      Add a description of what this file does here!
 -->
@@ -37,6 +38,7 @@
 <html lang="en-us">
   <head>
     <meta charset="utf-8">
+    <link rel="stylesheet" href="style.css">
     <title><!--Title of your page--></title>
   </head>
   <body>
