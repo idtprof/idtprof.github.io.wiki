@@ -5,7 +5,7 @@
 <!--
      Name: your-name-here
      Date: the-date-here
-     Section: class-and-section-here
+     Section: ITSE-1411
 
      Add a description of what this file does here!
 -->
