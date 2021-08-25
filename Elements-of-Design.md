@@ -14,7 +14,7 @@
 
 **Value** - Another word for the lightness or darkness of an area. Brightness measured in relationship to a  graded scale from white to black.
 
-# Principles of Design
+## Principles of Design
 
 The principles of design are applicable to all design disciplines including - but not exclusive to -
 architecture, art, graphics, fashion, industrial design, poetry, writing, and web design.
