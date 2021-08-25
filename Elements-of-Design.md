@@ -8,7 +8,7 @@
 
 **Space** - A two-or three-dimensional element defined by other elements of design.
 
-**Texture **- A technique used in two-dimensional design to replicate three-dimensional surfaces through  various drawing and media techniques. On three-dimensional surfaces, it is experienced by touch or by  visual experience.
+**Texture** - A technique used in two-dimensional design to replicate three-dimensional surfaces through  various drawing and media techniques. On three-dimensional surfaces, it is experienced by touch or by  visual experience.
 
 **Type** - Also known as typography, and it is considered an element in graphic design. Although it consists  of elements of design, it is - in itself - often an element in the form of visual communication.
 
