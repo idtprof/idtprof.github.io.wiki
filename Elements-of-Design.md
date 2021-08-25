@@ -1,10 +1,10 @@
 **Color** - typically known as hue. This word represents a specific color or light wavelength found in the  color spectrum, ranging circularly from red to yellow, green, blue and back to red.
 
-**Line **- is a line just a series of points? Or is it the best way to get from point "A" to point "B"? As a  geometric conception, a line is a point in motion, with only one dimension - length. Line has both a  position and a direction in space. The variables of line are: size, shape, position, direction, number,  interval and density. Points create lines, lines create shapes or planes and volume.
+**Line** - is a line just a series of points? Or is it the best way to get from point "A" to point "B"? As a  geometric conception, a line is a point in motion, with only one dimension - length. Line has both a  position and a direction in space. The variables of line are: size, shape, position, direction, number,  interval and density. Points create lines, lines create shapes or planes and volume.
 
-**Mass **- Here, mass is interchangeable with volume. A mass is a solid body or a grouping of visual  elements (line, color, texture, etc.) that compose a solid form. Volume is a three-dimensional form  comprising length, width, and depth. Three-dimensional forms contain points (vertices), lines (edges), and  planes (surfaces). A mass is the two-dimensional appearance of a three-dimensional form.
+**Mass** - Here, mass is interchangeable with volume. A mass is a solid body or a grouping of visual  elements (line, color, texture, etc.) that compose a solid form. Volume is a three-dimensional form  comprising length, width, and depth. Three-dimensional forms contain points (vertices), lines (edges), and  planes (surfaces). A mass is the two-dimensional appearance of a three-dimensional form.
 
-**Movement **- Also known as motion. This element portrays the act or process of changing place or  direction, orientation, and/or position through the visual illustration of starting or stopping points, blurring  of action, etc. This is not animation, although animation is an end product of movement, as well as other  elements of design.
+**Movement** - Also known as motion. This element portrays the act or process of changing place or  direction, orientation, and/or position through the visual illustration of starting or stopping points, blurring  of action, etc. This is not animation, although animation is an end product of movement, as well as other  elements of design.
 
 **Space** - A two-or three-dimensional element defined by other elements of design.
 
