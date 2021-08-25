@@ -27,7 +27,7 @@ The principles of design are tools used to format the elements of design.
 
 **Direction** - Utilizing movement to create the visual illusion of displacement.
 
-Economy – A principle operating on the "slim." Especially important when dealing with clients, where  their product or service is more important than the elaboration of design elements. Can also be  considered "precise," or "simplistic." Or, it can be considered great design.
+**Economy** – A principle operating on the "slim." Especially important when dealing with clients, where  their product or service is more important than the elaboration of design elements. Can also be  considered "precise," or "simplistic." Or, it can be considered great design.
 
 **Emphasis** - Also known as dominance. This condition exists when an element or elements within a visual  format contain a hierarchy of visual importance.
 
